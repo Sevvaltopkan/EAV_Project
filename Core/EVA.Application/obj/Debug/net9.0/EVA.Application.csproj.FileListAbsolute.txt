@@ -1,0 +1,17 @@
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Application.deps.json
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Application.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Application.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Contract.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Domain.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Domain.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\bin\Debug\net9.0\EVA.Contract.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.csproj.AssemblyReference.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.AssemblyInfoInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.AssemblyInfo.cs
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.csproj.CoreCompileInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Appl.1E3A44E6.Up2Date
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\refint\EVA.Application.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\EVA.Application.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Application\obj\Debug\net9.0\ref\EVA.Application.dll

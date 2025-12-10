@@ -1,0 +1,6 @@
+@EVA.WebApi_HostAddress = http://localhost:5125
+
+GET {{EVA.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

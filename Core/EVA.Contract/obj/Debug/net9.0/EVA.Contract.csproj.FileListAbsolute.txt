@@ -1,0 +1,15 @@
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\bin\Debug\net9.0\EVA.Contract.deps.json
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\bin\Debug\net9.0\EVA.Contract.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\bin\Debug\net9.0\EVA.Contract.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\bin\Debug\net9.0\EVA.Domain.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\bin\Debug\net9.0\EVA.Domain.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.csproj.AssemblyReference.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.AssemblyInfoInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.AssemblyInfo.cs
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.csproj.CoreCompileInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Cont.C1F00157.Up2Date
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\refint\EVA.Contract.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\EVA.Contract.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Contract\obj\Debug\net9.0\ref\EVA.Contract.dll

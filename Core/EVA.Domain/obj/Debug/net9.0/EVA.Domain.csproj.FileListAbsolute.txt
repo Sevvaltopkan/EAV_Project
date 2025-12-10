@@ -1,0 +1,11 @@
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\bin\Debug\net9.0\EVA.Domain.deps.json
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\bin\Debug\net9.0\EVA.Domain.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\bin\Debug\net9.0\EVA.Domain.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.AssemblyInfoInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.AssemblyInfo.cs
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.csproj.CoreCompileInputs.cache
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\refint\EVA.Domain.dll
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\EVA.Domain.pdb
+C:\Users\topka\source\repos\EVA\Core\EVA.Domain\obj\Debug\net9.0\ref\EVA.Domain.dll

@@ -1,0 +1,158 @@
+
+                    EAV (Entity-Attribute-Value) MODELİ RAPORU
+
+
+1. EAV NEDİR?
+
+EAV, veritabanı tasarımında kullanılan bir yöntemdir. Açılımı Entity-Attribute-Value 
+yani Türkçe karşılığıyla Varlık-Özellik-Değer şeklindedir.
+
+Daha önce bir ürün tablosu oluşturduğumuzda şöyle kolonlar koymuştuk:
+- Id
+- ProductName
+- UnitPrice
+- Description
+
+Ancak her ürün kategorisinin kendine ait özellikleri bulunabilir
+
+Mesela:
+- Telefon satıyorsak: Ekran boyutu, RAM, Batarya kapasitesi lazım
+- Ayakkabı satıyorsak: Numara, Malzeme, Renk lazım
+- Kitap satıyorsak: Yazar, Sayfa sayısı, Yayınevi lazım
+
+Bunların hepsini Product tablosuna kolon olarak eklersek tablo çok şişer. 
+Üstelik telefon için eklediğimiz "RAM" kolonu, kitap satarken boş kalır.
+Bu da hem karmaşık hem de verimsiz bir yapı oluşturur.
+
+İşte EAV modeli tam bu sorunu çözmek için kullanmamız gerekir.
+
+
+2. EAV NASIL ÇALIŞIR?
+
+EAV modelinde 3 ana kavram var:
+
+Entity (Varlık)    -> Ürünün kendisi (iPhone 15, Nike Ayakkabı, vb.)
+Attribute (Özellik) -> Özellik tanımı (Ekran Boyutu, RAM, Numara, vb.)
+Value (Değer)      -> O ürün için o özelliğin değeri ("6.1 inch", "8 GB", "42")
+
+
+Göründüğü gibi her ürün için istediğimiz kadar özellik ekleyebiliyoruz.
+Yeni bir özellik lazım olduğunda sadece Attribute tablosuna bir satır ekliyoruz.
+Bu sayede tabloya yeni kolon eklemeye gerek kalmıyor!
+
+
+3. BU PROJEYE NEDEN EKLEDİM?
+
+
+E-ticaret projelerinde en büyük sorunlardan biri budur: Her kategorinin 
+farklı özellikleri olması.
+Pratikte, bir e-ticaret sitesi yapıyldığında müşteri isteğine göre yeni kategori ve ürünler ekleyebiliyoruz
+Böyle bir durumda her seferinde veritabanına yeni kolonlar eklememiz gerekiyor. Tam da burada EAV modeline talep doğuyor!
+
+EAV modeli sayesinde:
+- Yeni kategori eklendiğinde veritabanı yapısını değiştirmemize gerek kalmıyor
+- Her kategoriye istediğimiz kadar özellik tanımlayabiliyoruz
+- Sistem esnek ve genişletilebilir oluyor
+
+Trendyol, Hepsiburada gibi birçok büyük e-ticaret siteleri de benzer yapılar kullanıyor.
+
+
+4. PROJEDE NEREDE KULLANDIM?
+
+
+Projede 2 tane entity oluşturdum EAV için:
+
+a) Attribute (Özellik) Entity'si
+   Dosya: Core/EVA.Domain/Entities/Attribute.cs
+   
+   Bu tabloda özellik tanımları tutuluyor:
+   - AttributeName: Özelliğin adı (Ekran Boyutu, RAM, vs.)
+   - DataType: Veri tipi (string, int, decimal)
+   - Unit: Birimi (inch, GB, mAh, cm)
+   - CategoryId: Hangi kategoriye ait (opsiyonel)
+   - IsRequired: Zorunlu mu değil mi
+
+b) ProductAttributeValue Entity'si
+   Dosya: Core/EVA.Domain/Entities/ProductAttributeValue.cs
+   
+   Bu tabloda ürünlerin özellik değerleri tutuluyor:
+   - ProductId: Hangi ürün
+   - AttributeId: Hangi özellik
+   - Value: Değeri ne
+
+
+5. NASIL KULLANILIR?
+
+Örnek senaryo üzerinden anlatacak olursam:
+
+Adım 1: Kategori oluştur
+        POST /api/Category
+        { "categoryName": "Telefonlar" }
+
+Adım 2: Bu kategoriye özellikler tanımla
+        POST /api/Attribute
+        { 
+          "attributeName": "Ekran Boyutu", 
+          "dataType": "string", 
+          "unit": "inch",
+          "categoryId": 1 
+        }
+        
+        POST /api/Attribute
+        { 
+          "attributeName": "RAM", 
+          "dataType": "string", 
+          "unit": "GB",
+          "categoryId": 1 
+        }
+
+Adım 3: Ürün ekle
+        POST /api/Product
+        { 
+          "productName": "iPhone 15", 
+          "unitPrice": 45000,
+          "categoryId": 1 
+        }
+
+Adım 4: Ürüne özellik değerlerini ata
+        POST /api/ProductAttributeValue
+        { "productId": 1, "attributeId": 1, "value": "6.1" }
+        
+        POST /api/ProductAttributeValue
+        { "productId": 1, "attributeId": 2, "value": "8" }
+
+Adım 5: Ürünün özelliklerini getir
+        GET /api/ProductAttributeValue/product/1
+        
+        Sonuç:
+        [
+          { "attributeName": "Ekran Boyutu", "value": "6.1", "unit": "inch" },
+          { "attributeName": "RAM", "value": "8", "unit": "GB" }
+        ]
+
+
+6. AVANTAJLARI
+
+- Esneklik: Yeni özellik eklemek çok kolay
+- Veritabanı temiz kalıyor: Gereksiz boş kolonlar olmuyor
+- Kategoriye özel: Her kategori kendi özelliklerine sahip olabiliyor
+- Dinamik yapı: Kod değişikliği yapmadan yeni özellikler eklenebiliyor
+
+
+7. DEZAVANTAJLARI
+
+
+- Sorgular biraz daha karmaşık olabiliyor
+- Performans için dikkatli tasarım gerekiyor
+- Raporlama yaparken join işlemleri artıyor
+
+Ama e-ticaret gibi dinamik yapılarda avantajları dezavantajlarından çok daha fazla.
+
+
+                              SONUÇ
+
+
+EAV modeli, e-ticaret sistemlerinde ürün özelliklerini dinamik olarak yönetmek 
+için kullanılan pratik bir çözüm. Bu projede Attribute ve ProductAttributeValue 
+entity'leri ile bu yapıyı kurdum. Böylece sisteme yeni bir kategori veya özellik 
+eklendiğinde veritabanı yapısını değiştirmeme gerek kalmıyor.
